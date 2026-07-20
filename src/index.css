@@ -1,0 +1,48 @@
+:root {
+  --bg: #f0f2f5;
+  --surface: #ffffff;
+  --surface-2: #f7f7f7;
+  --header-bg: #eef0f2;
+  --text: #222;
+  --muted: #666;
+  --border: #ddd;
+  --row-border: #eee;
+  --row-alt: #fafafa;
+  --row-hover: #f3f8f5;
+  --accent: #0d7a56;
+  --accent-hover: #0a6345;
+  --accent-soft: #d8f3e7;
+  --accent-ink: #0b5c40;
+  --font: system-ui, Arial, sans-serif;
+  --font-mono: Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
